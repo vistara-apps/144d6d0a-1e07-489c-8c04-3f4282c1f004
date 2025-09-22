@@ -6,14 +6,15 @@ import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { SUBSCRIPTION_TIERS } from '@/lib/constants';
 import { formatCurrency } from '@/lib/utils';
-import { 
-  User, 
-  CreditCard, 
-  Shield, 
-  Bell, 
+import {
+  User,
+  CreditCard,
+  Shield,
+  Bell,
   Smartphone,
   LogOut,
-  Crown
+  Crown,
+  Plus
 } from 'lucide-react';
 
 export default function Settings() {
