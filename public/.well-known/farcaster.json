@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "RoundUp Crypto",
+    "subtitle": "Built with Zara",
+    "description": "RoundUp Crypto is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://144d6d0a1e07489c8c043f4282c1f004-lli9.vercel.app",
+    "splashImageUrl": "https://144d6d0a1e07489c8c043f4282c1f004-lli9.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://144d6d0a1e07489c8c043f4282c1f004-lli9.vercel.app/image.png",
+    "tagline": "RoundUp Crypto",
+    "screenshotUrls": [
+      "https://144d6d0a1e07489c8c043f4282c1f004-lli9.vercel.app/screenshot.png",
+      "https://144d6d0a1e07489c8c043f4282c1f004-lli9.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://144d6d0a1e07489c8c043f4282c1f004-lli9.vercel.app/api/webhook"
+  }
+}
