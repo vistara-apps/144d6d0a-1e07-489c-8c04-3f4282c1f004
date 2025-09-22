@@ -1,0 +1,24 @@
+{
+  "frame": {
+    "version": "1",
+    "name": "RoundUp Crypto",
+    "homeUrl": "https://roundup-crypto.vercel.app",
+    "iconUrl": "https://roundup-crypto.vercel.app/icon.png",
+    "splashImageUrl": "https://roundup-crypto.vercel.app/splash.png",
+    "splashBackgroundColor": "#1e3a8a",
+    "subtitle": "Automated crypto investing",
+    "description": "Turn spare change into automated crypto investments with a social touch. Build wealth effortlessly through round-ups and achieve goals with friends.",
+    "screenshotUrls": [
+      "https://roundup-crypto.vercel.app/screenshot1.png",
+      "https://roundup-crypto.vercel.app/screenshot2.png",
+      "https://roundup-crypto.vercel.app/screenshot3.png"
+    ],
+    "primaryCategory": "finance",
+    "tags": ["crypto", "investing", "roundup", "social", "savings", "defi"],
+    "heroImageUrl": "https://roundup-crypto.vercel.app/hero.png",
+    "tagline": "Turn spare change into crypto wealth",
+    "ogTitle": "RoundUp Crypto - Automated Crypto Investing",
+    "ogDescription": "Build crypto wealth effortlessly by investing spare change from daily purchases. Join social groups and achieve financial goals together.",
+    "ogImageUrl": "https://roundup-crypto.vercel.app/og.png"
+  }
+}
