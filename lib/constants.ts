@@ -1,3 +1,5 @@
+import { RoundUpTransaction } from './types';
+
 export const SUBSCRIPTION_TIERS = {
   free: {
     name: 'Free',
